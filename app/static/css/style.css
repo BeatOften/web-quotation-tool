@@ -1,0 +1,48 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.table thead th {
+    white-space: nowrap;
+}
+
+.qty-input {
+    width: 80px;
+    text-align: center;
+}
+
+.price-display {
+    text-align: right;
+    font-family: 'Courier New', monospace;
+}
+
+.subtotal-display {
+    text-align: right;
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+}
+
+.grand-total {
+    font-size: 1.1em;
+}
+
+#import-results-content {
+    font-size: 0.95em;
+}
+
+.import-result-success {
+    color: #198754;
+}
+
+.import-result-error {
+    color: #dc3545;
+}
+
+.error-list {
+    max-height: 200px;
+    overflow-y: auto;
+}
